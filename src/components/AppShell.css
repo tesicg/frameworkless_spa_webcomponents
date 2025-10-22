@@ -1,0 +1,27 @@
+:host {
+    display: block;
+}
+nav {
+    padding: 1rem 0;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 1rem;
+}
+nav button {
+    font-size: 1.2rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid transparent;
+    background: none;
+    cursor: pointer;
+    margin-right: 10px;
+}
+nav button.active {
+    border-bottom: 2px solid #007bff;
+    font-weight: bold;
+    color: #0056b3;
+}
+.content > ::slotted(*) {
+    display: none;
+}
+.content > ::slotted(.active) {
+    display: block;
+}

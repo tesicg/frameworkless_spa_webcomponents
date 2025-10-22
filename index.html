@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Web Components Store</title>
+        <!-- Prevent an error:
+        GET http://localhost:5173/favicon.ico 404 (Not Found) -->
+        <link rel="shortcut icon" href="#" />
+        <link rel="stylesheet" href="styles.css" />
+        <!-- Use a module script to import our main JS file -->
+        <script type="module" src="/src/main.ts"></script>
+    </head>
+    <body>
+        <header>
+            <h1>Web Component Store</h1>
+        </header>
+        <main>
+            <app-shell>
+                <product-list
+                    slot-view="products"
+                    class="active"
+                /></product-list>
+                <shopping-cart slot-view="cart"></shopping-cart>
+            </app-shell>
+        </main>
+    </body>
+</html>
